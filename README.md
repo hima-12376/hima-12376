@@ -2,85 +2,107 @@
 
 Final Year B.Tech Computer Science Engineering Student
 
+Interested in Artificial Intelligence, Machine Learning, Computer Vision, Natural Language Processing, and Large Language Models.
+
+---
+
 ## About Me
 
-I am a final-year Computer Science Engineering student with a strong interest in Artificial Intelligence, Machine Learning, Computer Vision, and Natural Language Processing. I enjoy building practical AI applications, exploring modern technologies, and continuously improving my software development and problem-solving skills through academic and personal projects.
+I am a final-year Computer Science Engineering student with a strong interest in Artificial Intelligence and Machine Learning. I enjoy building end-to-end AI applications that solve real-world problems using deep learning, computer vision, natural language processing, and large language models.
 
-## Areas of Interest
+I am currently expanding my knowledge in Retrieval-Augmented Generation (RAG), Visual Question Answering (VQA), and Multi-Agent AI systems while continuously improving my problem-solving and software development skills.
 
-* Artificial Intelligence
-* Machine Learning
-* Computer Vision
-* Natural Language Processing
-* Large Language Models
-* Data Science
+---
 
 ## Technical Skills
 
 ### Programming Languages
 
-* Python
-* Java
-* C
-* SQL
+- Python
+- Java
+- C
+- SQL
 
-### Frameworks and Libraries
+### Artificial Intelligence & Machine Learning
 
-* PyTorch
-* TensorFlow
-* Scikit-learn
-* OpenCV
-* spaCy
-* FastAPI
-* Flask
-* Streamlit
-* LangChain
+- PyTorch
+- TensorFlow
+- Scikit-learn
+- OpenCV
+- Hugging Face Transformers
+- LangChain
 
-### Tools and Platforms
+### Web & Backend Development
 
-* Git
-* GitHub
-* Visual Studio Code
-* Google Colab
+- Flask
+- FastAPI
+- Streamlit
 
-## Featured Projects
+### Tools & Platforms
 
-### Dasapushpam Plant Classification
-
-Developed a deep learning-based medicinal plant classification system using transfer learning and computer vision techniques. Built and curated a custom Dasapushpam image dataset, performed image preprocessing, and trained convolutional neural network models for plant recognition.
-
-### Visual Question Answering (Ongoing)
-
-Developing a multimodal Visual Question Answering system capable of answering natural language questions about medicinal plant images. The project integrates computer vision and natural language processing techniques using deep learning models.
-
-### Course Review Topic and Aspect-Based Sentiment Analyzer
-
-Developed an Aspect-Based Sentiment Analysis (ABSA) system to extract course review aspects such as instructors, assignments, examinations, and syllabus using spaCy. Implemented a hybrid transformer architecture combining fine-tuned DeBERTa and RoBERTa models with ensemble probability fusion for Positive, Neutral, and Negative sentiment classification. Built a Flask-based web application featuring an interactive dashboard for real-time review analysis, sentiment visualization, and confidence score reporting.
-
-### Multimodal Misinformation Monitoring Dashboard
-
-Developed a transformer-based NLP system for real-time rumor credibility assessment and linguistic misinformation analysis. Integrated multimodal verification modules including web news cross-checking and AI-generated video authenticity detection to identify misinformation. Built an interactive Streamlit dashboard that simulates misinformation spread across social networks while visualizing credibility, emotion amplification, and trust metrics.
-
-### COVID-19 Data Analysis and Visualization
-
-Analyzed COVID-19 daily case data using Python and Pandas to identify trends and infection patterns across India. Performed data preprocessing and time-series analysis on data from 2020 to 2024 and created visualizations using Matplotlib to illustrate daily cases and pandemic waves.
-
-### Multi-Agent RAG Smart Document Question Answering (Planned)
-
-Planning to build a multi-agent Retrieval-Augmented Generation (RAG) system using LangGraph and Docling for intelligent document processing, hybrid retrieval, and question answering over PDF documents.
-
-## Currently Learning
-
-* Large Language Models (LLMs)
-* Retrieval-Augmented Generation (RAG)
-* LangGraph
-* Advanced Computer Vision
-* AI System Design
-
-## Connect With Me
-
-* GitHub: https://github.com/hima-12376
+- Git
+- GitHub
+- Google Colab
+- Visual Studio Code
 
 ---
 
-Thank you for visiting my GitHub profile. Feel free to explore my repositories and follow my progress as I continue building AI and software engineering projects.
+## GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hima-12376&show_icons=true&theme=default)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hima-12376&layout=compact&theme=default)
+
+---
+
+## Featured Projects
+
+### Deep Learning-Based Classification of Dasapushpam Herbs
+
+Developed a deep learning-based medicinal herb classification system using a custom dataset of Dasapushpam herbs. Evaluated MobileNetV2, EfficientNet-B0, and YOLOv8n-cls using transfer learning and performed feature embedding visualization using t-SNE.
+
+**Repository:**  
+https://github.com/hima-12376/dasapushpam-plant-classification
+
+---
+
+### Multimodal Misinformation Monitoring Dashboard
+
+Built an AI-powered misinformation monitoring system capable of rumor credibility analysis, emotion detection, AI-generated media detection, misinformation spread simulation, and interactive visualization using Streamlit.
+
+**Repository:**  
+https://github.com/hima-12376/multimodal-misinformation-monitoring-dashboard
+
+**Live Demo:**  
+https://rumor-spread-simulator-stnxghueychmfaw8vnwyqc.streamlit.app/
+
+---
+
+### Course Review Topic and Aspect-Based Sentiment Analyzer
+
+Developed an Aspect-Based Sentiment Analysis (ABSA) system using transformer-based models to analyze course reviews, extract aspects, classify sentiment, and visualize insights through an interactive web application.
+
+**Repository:**  
+https://github.com/hima-12376/course-review-absa
+
+---
+
+## Currently Working On
+
+- Visual Question Answering (VQA) using Deep Learning
+- Multi-Agent RAG Smart Document Question Answering
+- Data Structures and Algorithms
+
+---
+
+## Connect With Me
+
+**LinkedIn**  
+(Add your LinkedIn profile)
+
+**Email**  
+(Add your professional email)
+
+---
+
+Thank you for visiting my GitHub profile.
