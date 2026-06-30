@@ -47,14 +47,6 @@ I am currently expanding my knowledge in Retrieval-Augmented Generation (RAG), V
 
 ---
 
-## GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hima-12376&show_icons=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hima-12376&layout=compact&theme=default)
-
----
-
 ## Featured Projects
 
 ### Deep Learning-Based Classification of Dasapushpam Herbs
@@ -97,11 +89,10 @@ https://github.com/hima-12376/course-review-absa
 
 ## Connect With Me
 
-**LinkedIn**  
-(Add your LinkedIn profile)
+
 
 **Email**  
-(Add your professional email)
+himapaul16@gmail.com
 
 ---
 
