@@ -80,8 +80,6 @@ Planning to build a multi-agent Retrieval-Augmented Generation (RAG) system usin
 ## Connect With Me
 
 * GitHub: https://github.com/hima-12376
-* LinkedIn: Add your LinkedIn profile
-* Email: Add your email address
 
 ---
 
