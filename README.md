@@ -2,15 +2,15 @@
 
 Final Year B.Tech Computer Science Engineering Student
 
-Interested in Artificial Intelligence, Machine Learning, Computer Vision, Natural Language Processing, and Large Language Models.
+Interested in Artificial Intelligence, Machine Learning, Computer Vision, Natural Language Processing, Large Language Models, and Software Development.
 
 ---
 
 ## About Me
 
-I am a final-year Computer Science Engineering student with a strong interest in Artificial Intelligence and Machine Learning. I enjoy building end-to-end AI applications that solve real-world problems using deep learning, computer vision, natural language processing, and large language models.
+I am a final-year Computer Science Engineering student with a strong interest in Artificial Intelligence and Machine Learning. I enjoy building end-to-end AI applications and software systems that solve real-world problems using deep learning, computer vision, natural language processing, data analytics, and modern backend technologies.
 
-I am currently expanding my knowledge in Retrieval-Augmented Generation (RAG), Visual Question Answering (VQA), and Multi-Agent AI systems while continuously improving my problem-solving and software development skills.
+I am currently expanding my knowledge in Retrieval-Augmented Generation (RAG), Visual Question Answering (VQA), Multi-Agent AI systems, and Software Engineering while continuously improving my problem-solving and development skills.
 
 ---
 
@@ -37,6 +37,12 @@ I am currently expanding my knowledge in Retrieval-Augmented Generation (RAG), V
 - Flask
 - FastAPI
 - Streamlit
+- REST APIs
+
+### Databases
+
+- SQLite
+- MySQL
 
 ### Tools & Platforms
 
@@ -49,9 +55,18 @@ I am currently expanding my knowledge in Retrieval-Augmented Generation (RAG), V
 
 ## Featured Projects
 
+### Productivity Analytics Dashboard
+
+Developed a desktop analytics application that automatically tracks active application usage, categorizes digital activities, stores usage history in SQLite, and visualizes productivity insights through an interactive Flask dashboard with REST APIs.
+
+**Repository:**  
+https://github.com/hima-12376/productivity-analytics-dashboard
+
+---
+
 ### Deep Learning-Based Classification of Dasapushpam Herbs
 
-Developed a deep learning-based medicinal herb classification system using a custom dataset of Dasapushpam herbs. Evaluated MobileNetV2, EfficientNet-B0, and YOLOv8n-cls using transfer learning and performed feature embedding visualization using t-SNE.
+Developed a deep learning-based medicinal herb classification system using a custom dataset of Dasapushpam herbs. Compared MobileNetV2, EfficientNet-B0, and YOLOv8n-cls using transfer learning and achieved up to **95% validation accuracy**.
 
 **Repository:**  
 https://github.com/hima-12376/dasapushpam-plant-classification
@@ -60,7 +75,7 @@ https://github.com/hima-12376/dasapushpam-plant-classification
 
 ### Multimodal Misinformation Monitoring Dashboard
 
-Built an AI-powered misinformation monitoring system capable of rumor credibility analysis, emotion detection, AI-generated media detection, misinformation spread simulation, and interactive visualization using Streamlit.
+Built an AI-powered misinformation monitoring system for rumor credibility analysis, emotion detection, AI-generated media detection, misinformation spread simulation, and interactive visualization.
 
 **Repository:**  
 https://github.com/hima-12376/multimodal-misinformation-monitoring-dashboard
@@ -81,15 +96,13 @@ https://github.com/hima-12376/course-review-absa
 
 ## Currently Working On
 
-- Visual Question Answering (VQA) using Deep Learning
 - Multi-Agent RAG Smart Document Question Answering
+- Visual Question Answering (VQA) using Deep Learning
 - Data Structures and Algorithms
 
 ---
 
 ## Connect With Me
-
-
 
 **Email**  
 himapaul16@gmail.com
